@@ -8,8 +8,8 @@ Para usar uma voz, passe o `voice_id` em `generate_audio` com `kind: speech` e `
 
 | Papel no canal | Nome | voice_id | Por que entrou | Status |
 |---|---|---|---|---|
-| Voz principal atual | Leonardo Alano · Voz da Presença | `38umguUvfhBpKLaVvvlJ` | Usada nos 17 primeiros vídeos | Aprovada |
-| Contador de histórias grave | Antônio · Deep, Warm, Calm Storyteller | `oQtRiHTYSl1XeCm4tuUw` | Grave, quente e pausada; feita para narrativa emotiva | Em teste (Haja luz) |
+| Voz principal do canal | Leonardo Alano · Voz da Presença | `38umguUvfhBpKLaVvvlJ` | Usada em todos os vídeos; mantida após o teste comparativo | **Escolhida** |
+| Contador de histórias grave | Antônio · Deep, Warm, Calm Storyteller | `oQtRiHTYSl1XeCm4tuUw` | Grave, quente e pausada; feita para narrativa emotiva | Testada no Haja luz; não escolhida |
 | Calmo e firme | Filipe · Natural, Calm and Steady | `mQTtm28IjDcoO2sbXmov` | Natural e estável, bom para roteiros mais íntimos | A testar |
 | Calmo e articulado | Andrey · Versatile, Pleasant, Articulate | `ceOf6Sb1xKhC0ZVxHIzb` | Dicção clara para trechos com termos estrangeiros | A testar |
 | Grave e maduro | Doug · Deep, Warm, Trustworthy | `5KSbcg11yf6suPHGjMBH` | Voz madura para histórias de mestres e anciãos | A testar |
